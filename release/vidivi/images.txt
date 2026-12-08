@@ -1,2 +1,1 @@
-mosipdev/dsl-orchestrator:release-1.6.x 1.6.x
-mosipdev/dsl-packetcreator:release-1.6.x 1.6.x
+mosipdev/apitest-idrepo:release-1.4.x 1.4.x
